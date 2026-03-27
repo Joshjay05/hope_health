@@ -1,0 +1,25 @@
+{
+  "common": {
+    "welcome": "Welcome to MyLabScope",
+    "login": "Login",
+    "signup": "Sign Up",
+    "dashboard": "Dashboard"
+  },
+  "landing": {
+    "hero": {
+      "title": "Laboratory Management Made Simple",
+      "subtitle": "Streamline your lab operations with our comprehensive platform",
+      "cta": "Get Started"
+    },
+    "trust": {
+      "title": "Trusted by people using these companies"
+    }
+  },
+  "auth": {
+    "email": "Email Address",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "signIn": "Sign In"
+  }
+}
